@@ -20,15 +20,45 @@ I work across the stack, from React and Next.js frontends to FastAPI backends, P
 
 ## Tech Stack
 
-**Languages** — Python · TypeScript · JavaScript · SQL
+### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**Web & Backend** — FastAPI · Flask · Django · Next.js · React · Angular · React Flow
+### Web & Backend
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![React Flow](https://img.shields.io/badge/React_Flow-FF0072?style=flat-square&logo=react&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 
-**AI & Generative AI** — OpenAI API · LangChain · RAG · AI Agents · Semantic Search · Prompt Engineering
+### AI & Generative AI
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=flat-square)
+![AI Agents](https://img.shields.io/badge/AI_Agents-7B61FF?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-FF6F61?style=flat-square)
+![Semantic Search](https://img.shields.io/badge/Semantic_Search-00897B?style=flat-square)
 
-**Data & Infrastructure** — PostgreSQL · MySQL · Redis · Celery · SQLAlchemy · FAISS
+### Data & Infrastructure
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square)
+![FAISS](https://img.shields.io/badge/FAISS-Vector_Search-00599C?style=flat-square)
 
-**Cloud & Data Engineering** — Azure · Databricks · PySpark · Oracle Cloud · Docker · Git · Power BI
+### Cloud & Data Engineering
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=oracle&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
 ## Featured Projects
 
@@ -90,8 +120,12 @@ More projects on my [GitHub repositories](https://github.com/viveksharma-13?tab=
 ## GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=viveksharma-13&show_icons=true&hide_border=true&theme=transparent" alt="GitHub statistics" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=viveksharma-13&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" height="150" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=viveksharma-13&theme=transparent" alt="GitHub statistics" height="150" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=viveksharma-13&theme=transparent" alt="Most used languages" height="150" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=viveksharma-13&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
 </p>
 
 ## Connect
