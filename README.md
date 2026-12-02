@@ -9,7 +9,7 @@ Pune, India · 2+ years of professional experience · M.Tech in Artificial Intel
 [LinkedIn](https://linkedin.com/in/vivek-sharma-ai) · [GitHub](https://github.com/viveksharma-13) · [Email](mailto:vivek.sharma227777@gmail.com)
 
 <!-- PORTFOLIO_LINK_START -->
-**Portfolio:** Coming soon — live portfolio link will be added here once deployed on Vercel.
+**Portfolio:** [viveksharma.dev](https://viveksharma.dev)
 <!-- PORTFOLIO_LINK_END -->
 
 ---
@@ -68,6 +68,7 @@ Python · FastAPI · Next.js · React Flow · PostgreSQL · Redis/Celery · Dock
 Visual workflow editor with manual and webhook triggers, HTTP nodes, LLM operations, conditions, delays, and logging. Graph-based execution engine with validation, branching, retries, timeout handling, cancellation, and cycle protection — plus asynchronous execution, PostgreSQL persistence of run history, JWT auth, workspace access control, encrypted credentials, and versioned publishing.
 
 **Repo:** [ai-automation-platform](https://github.com/viveksharma-13/ai-automation-platform)
+**Live Demo:** [viveksharma.dev](https://viveksharma.dev)
 
 ### AI Multi-Agent Customer Service Chatbot
 Python · RAG · LLM APIs · Semantic Retrieval · React Native
